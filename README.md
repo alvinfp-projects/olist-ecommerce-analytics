@@ -16,7 +16,9 @@ End-to-end E-commerce Sales and Delivery analysis project using Python (Google C
 Python (Google Colab: pandas) · PostgreSQL · Tableau Public
 
 ## Process
-Data Cleaning (`Olist_Dataset_Cleaning_Python.ipynb`) → Relational Tables & Analytical View (`Olist_Dataset_Analysis_PostgreSQL.sql`) → Interactive Dashboard (Tableau Public)
+Data Cleaning (`Olist_Dataset_Cleaning_Python.ipynb`) → 
+Relational Tables & Analytical View (`Olist_Dataset_Analysis_PostgreSQL.sql`) → 
+Interactive Dashboard (Tableau Public)
 
 ## Key Insights & Recommendations
 1. **Late delivery is linked to much lower reviews** (2.27 vs 4.29).
