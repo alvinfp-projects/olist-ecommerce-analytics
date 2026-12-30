@@ -2,7 +2,7 @@
 
 End-to-end E-commerce Sales and Delivery analysis project using Python (Google Colab), PostgreSQL, and Tableau Public.
 
-**Live Dashboard:** [View on Tableau Public](https://public.tableau.com/views/Olist_Ecommerce_Analytics_Project/OlistDashboard)
+**Dashboard:** [View on Tableau Public](https://public.tableau.com/views/Olist_Ecommerce_Analytics_Project/OlistDashboard)
 
 ![Olist E-Commerce Dashboard](Olist%20E-Commerce%20Dashboard.png)
 
